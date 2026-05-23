@@ -8,7 +8,7 @@ import com.example.mobdevfinal.screens.login.LoginActivity
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // Redirect to Login
+
         startActivity(Intent(this, LoginActivity::class.java))
         finish()
     }
