@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#D92243</color> <!-- Red/Crimson -->
+    <color name="primary_light">#F69D39</color> <!-- Orange -->
+    <color name="primary_dark">#D92243</color> <!-- Red/Crimson -->
+    <color name="accent">#E0C375</color> <!-- Gold -->
+
+    <color name="bg_light">#FFF5E5</color> <!-- Cream/Off-white -->
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#202124</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="input_stroke">#DADCE0</color>
+    <color name="hint_color">#9AA0A6</color>
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_600">#757575</color>
+
+    <!-- Old Colors for compatibility if still used -->
+    <color name="orange_50">#FFF3E5</color>
+    <color name="orange_100">#FFE0B2</color>
+</resources>

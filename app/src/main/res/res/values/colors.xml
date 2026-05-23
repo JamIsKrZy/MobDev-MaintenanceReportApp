@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#FFF57C00</color> <!-- Orange 700 -->
+    <color name="primary_light">#FFFFB133</color> <!-- Orange Light -->
+    <color name="primary_dark">#FFBB4D00</color> <!-- Orange Dark -->
+    <color name="accent">#FF03DAC5</color>
+
+    <color name="orange_50">#FFF3E5</color>
+    <color name="orange_100">#FFE0B2</color>
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_600">#757575</color>
+</resources>
